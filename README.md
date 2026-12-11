@@ -306,6 +306,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [growth-hacker](./plugins/growth-hacker)
 - [Hermes Tweet](https://github.com/Xquik-dev/hermes-tweet) - Native Hermes Agent plugin for X/Twitter research, monitoring, drafting, follower exports, and approval-gated actions.
 - [instagram-curator](./plugins/instagram-curator)
+- [Lead Scorer Outreach](https://github.com/nymphar-ai/lead-scorer-plugin) - Qualify B2B companies against a product-specific scoring rubric and prepare outreach drafts for review using the Lead Scorer MCP server.
 - [poppify](./plugins/poppify) — photo-led short-form vertical reels (Instagram/TikTok/YouTube Shorts/Facebook) via MCP, $0.06/render, 50 free seeds, no subscription
 - [reddit-community-builder](./plugins/reddit-community-builder)
 - [taisly-agent-kit](https://github.com/taisly/agent)
